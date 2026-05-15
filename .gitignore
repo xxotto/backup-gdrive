@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Credenciales OAuth locales
+credentials.json
+token.json
+
+# Artefactos generados por el script
+drive_inventory.csv
+compare_report.csv
+local_compare_report.csv
+
+# Archivos locales de herramienta/OS
+.codex
+.DS_Store
+Thumbs.db
